@@ -18,3 +18,6 @@ https://github.com/NeroClo/group-46--2021/blob/master/Andy.html
 
 #Luigi
 https://github.com/NeroClo/group-46--2021/blob/master/Luigi.html
+
+#Nero
+https://github.com/NeroClo/group-46--2021/blob/master/Nero.html
