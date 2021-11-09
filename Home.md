@@ -4,5 +4,8 @@ https://github.com/NeroClo/group-46--2021/blob/master/Group%20Meeting%20Report%2
 #Stakeholder register
 https://github.com/NeroClo/group-46--2021/blob/master/risk_register.docx
 
+#Gantt chart
+https://github.com/NeroClo/group-46--2021/blob/master/Agile%20Gantt%20chart.xlsx
+
 #Resource Requirement List
 https://github.com/NeroClo/group-46--2021/blob/master/Resource%20Requirement%20List.docx
