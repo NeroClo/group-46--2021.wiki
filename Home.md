@@ -1,23 +1,23 @@
-##Meeting
+# Meeting
 https://github.com/NeroClo/group-46--2021/blob/master/Group%20Meeting%20Report%20template%20(1).docx
 
-#Risk register
+# Risk register
 https://github.com/NeroClo/group-46--2021/blob/master/risk_register.docx
 
-#Gantt chart
+# Gantt chart
 https://github.com/NeroClo/group-46--2021/blob/master/Agile%20Gantt%20chart.xlsx
 
-#Resource Requirement List
+# Resource Requirement List
 https://github.com/NeroClo/group-46--2021/blob/master/Resource%20Requirement%20List.docx
 
-#Stakeholder register
+# Stakeholder register
 https://github.com/NeroClo/group-46--2021/blob/master/Stakeholder%20register.html
 
-#Andy
+# Andy
 https://github.com/NeroClo/group-46--2021/blob/master/Andy.html
 
-#Luigi
+# Luigi
 https://github.com/NeroClo/group-46--2021/blob/master/Luigi.html
 
-#Nero
+# Nero
 https://github.com/NeroClo/group-46--2021/blob/master/Nero.html
