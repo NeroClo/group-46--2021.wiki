@@ -6,4 +6,5 @@
 | 4  |[26-10-2021] |Shortchanged Quality |Low |Medium |High |QIAQIA |Check the source of product problems, improve problems and replace inferior products |close
 | 5 |[26-10-2021] |The friction between contractor and customer |Medium |Low |Medium |OTTO |Coordinate the problems between contractor and customers,and communicate with both parties |close
 | 6 |[26-10-2021] |Weak Personnel |Medium |High |Medium |HECTOR |Formulate the tasks of each team member, complement each other's deficiencies, and seek help from others |close
+#Risk register
 [Risk register](https://github.com/NeroClo/group-46--2021/blob/master/risk_register.docx)
