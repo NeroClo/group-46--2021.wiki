@@ -12,6 +12,7 @@ Location： ZYU
 Job title:guard  
 Highest level of education:Graduated from high school  
 Annual income:50，000 dollars
+User requirements：Have a strong body，know how to use the gun and Abide by the law.There is no requirement for a degree
 
 ----------
 
