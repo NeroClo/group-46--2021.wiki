@@ -11,7 +11,7 @@ Location： ZYU
 Job title:Editor  
 Highest level of education:undergraduate  
 Annual income:100，000 dollars
-
+## User requirements：Familiar with editing, good at communication, doctoral degree
 ----------
 
 ----------
