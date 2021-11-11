@@ -17,6 +17,9 @@ https://github.com/NeroClo/group-46--2021/blob/master/risk_register.docx
 # Gantt chart
 https://github.com/NeroClo/group-46--2021/blob/master/Agile%20Gantt%20chart.xlsx
 
+# UAT(testing)
+https://github.com/NeroClo/group-46--2021/blob/master/User%20Acceptance%20Tests(2)(1)(1).xlsx
+
 # Resource Requirement List
 https://github.com/NeroClo/group-46--2021/blob/master/Resource%20Requirement%20List.docx
 
