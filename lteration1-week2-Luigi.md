@@ -12,7 +12,7 @@ Location：Italy
 Job title: Lawer  
 Highest level of education:Doctor  
 Annual income:150，000 dollars
-
+## User requirement：Familiar with law, loyal to the company, graduate degree or above
 ----------
 
 ----------
